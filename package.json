@@ -1,0 +1,10 @@
+{
+  "name": "jan-aushadhi-explorer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Dynamic explorer for 2,453 Pradhan Mantri Bhartiya Janaushadhi products — vanilla HTML/CSS/JS",
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}

@@ -1,0 +1,7 @@
+# Jan Aushadhi MediSearch - https://janaushadhimedisearch.netlify.app/
+# Allow all search engines to crawl the entire portal.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://janaushadhimedisearch.netlify.app/sitemap.xml
